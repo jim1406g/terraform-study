@@ -29,9 +29,9 @@ variable "yc_folder_id" {
 variable "zone_subnet" {
   default = {
     zone0 = {
-      zone      = "ru-central1-с"
-      subnet    = "default-ru-central1-c"
-      subnet_id = "b0cr9pu7n462h3lds9id"
+      zone      = "ru-central1-d"
+      subnet    = "default-ru-central1-d"
+      subnet_id = "fl8epqopnucq46c1njc2"
     }
     zone1 = {
       zone      = "ru-central1-a"
